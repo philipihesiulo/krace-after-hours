@@ -1,0 +1,43 @@
+{
+  "chunks": [
+    {
+      "file": "city_0.glb",
+      "materials": [
+        "Billboard_Back",
+        "Billboard_halcyon",
+        "Billboard_krace",
+        "Billboard_vanta",
+        "Bld_Concrete",
+        "Bld_Metal",
+        "Bld_Roof",
+        "Bld_Trim",
+        "Bld_brick_amber",
+        "Bld_corp_warm",
+        "Bld_glass_dark",
+        "Bld_glass_sapphire",
+        "Bld_glass_teal",
+        "Bld_hotel_magenta",
+        "Bld_industrial",
+        "Bld_parking",
+        "Bld_res_mixed",
+        "Emit_Amber",
+        "Emit_Blue",
+        "Emit_Cyan",
+        "Emit_Green",
+        "Emit_Pink",
+        "Emit_Red",
+        "Emit_Teal",
+        "Emit_Violet",
+        "Emit_Warm",
+        "Emit_White",
+        "Sign_Dark"
+      ],
+      "tris": 307494
+    }
+  ],
+  "counts": {
+    "front": 270,
+    "background": 195,
+    "far": 45
+  }
+}

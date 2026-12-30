@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KRACE // After Hours — VIDAA TV</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #04060b; color: #fff; font-family: sans-serif; }
+      .boot { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+      .boot b { font-size: 56px; font-style: italic; letter-spacing: 0.04em; }
+      .boot span { color: #2fe4ff; letter-spacing: 0.3em; font-size: 14px; }
+    </style>
+    <script>
+      // Entry point for VIDAA tiles / DevKit: forward to the game in TV mode, preserving any
+      // extra query parameters (e.g. ?paint=ion). It works at a domain root or any sub-path.
+      (function () {
+        var extra = location.search ? location.search.replace(/^\?/, '').replace(/(^|&)tv=\d+(&|$)/g, '$1') : '';
+        location.replace('./?tv=1' + (extra ? '&' + extra.replace(/&$/, '') : ''));
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="boot"><b>KRACE</b><span>AFTER HOURS · TV EDITION</span></div>
+  </body>
+</html>
